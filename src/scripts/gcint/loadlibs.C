@@ -123,7 +123,7 @@ int loadlibs()
   // extra ROOT libs
   gSystem->Load("libPhysics");
   gSystem->Load("libEG");
-  if (has_pythia6) gSystem->Load("libEGPythia6");
+  //if (has_pythia6) gSystem->Load("libEGPythia6");
   gSystem->Load("libGeom");
   gSystem->Load("libTree");
   gSystem->Load("libMathMore");
